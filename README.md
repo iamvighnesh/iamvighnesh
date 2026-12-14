@@ -5,8 +5,8 @@ Currently focused on shipping LLM agents to production and measuring them with e
 
 ## Now building
 
-- **hpc-ops-agent**: an MCP-based agent for AKS and HPC operations (Go, Python). TODO: link
-- **agent-evals**: an eval harness and failure analysis for tool-using agents (Python). TODO: link
+- **hpc-ops-agent**: an MCP-based agent for AKS and HPC operations (Go, Python). In progress, Jan 2027.
+- **agent-evals**: an eval harness and failure analysis for tool-using agents (Python). In progress, Feb 2027.
 
 ## Selected work
 
@@ -14,7 +14,6 @@ Currently focused on shipping LLM agents to production and measuring them with e
 | --- | --- |
 | [Azure/karpenter-provider-azure](https://github.com/Azure/karpenter-provider-azure) | Upstream Go contributor to AKS node autoscaling |
 | [intelligent-spot-scaling-on-aks](https://github.com/iamvighnesh/intelligent-spot-scaling-on-aks) | Spot VM scaling on AKS using the Spot Placement Score API (Terraform) |
-| [github-copilot-appmod-java](https://github.com/iamvighnesh/github-copilot-appmod-java) | Java application modernisation with GitHub Copilot |
 
 ## Open source
 
